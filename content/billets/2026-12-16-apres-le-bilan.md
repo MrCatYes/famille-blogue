@@ -40,7 +40,7 @@ Rien de spectaculaire, mais tous sont arrivés :
 
 ## Ce que je n'ai pas encore vérifié
 
-- **Les rappels ne partent pas encore.** La route qui les envoie refuse de fonctionner sans le secret `CRON_SECRET`, et je ne l'ai pas encore ajouté dans Vercel. Elle répond 503 en production, comme prévu.
+- **Les rappels sont actifs, mais aucun n'est encore parti.** *Mise à jour du 16 décembre au soir :* j'ai ajouté le secret `CRON_SECRET` dans Vercel. Le bouton « Redeploy » de Vercel a refusé de reconstruire l'app, parce que c'est la CI de GitHub qui la construit et lui envoie une version déjà prête. Il a fallu relancer l'étape de déploiement de la CI, qui relit les variables de Vercel. La route répond maintenant 401 à un appel sans le secret, au lieu de 503. Je n'ai pas encore reçu de vrai rappel : le premier envoi dira si tout fonctionne de bout en bout.
 - **Les fonctionnalités récentes n'ont été essayées qu'en démo.** Les échanges, le règlement, plusieurs enfants et le sac demandent deux vrais comptes. Les règles sont testées dans la base, mais je n'ai pas encore fait le parcours complet en production.
 
 ## Le rythme
@@ -48,3 +48,5 @@ Rien de spectaculaire, mais tous sont arrivés :
 Je dois être honnête là-dessus. Au jalon 3, j'avais adopté une story par séance, et l'assistant s'arrêtait avant chaque push et chaque fusion. Ces quatre jours ne ressemblent pas à ça : 48 commits et 25 fusions, dont 11 dans la seule journée du 15 décembre. Le 16, j'ai même levé la pause avant chaque fusion pour tout enchaîner jusqu'à la fin du cours.
 
 Chaque commit correspond quand même à une étape terminée et testée, chaque fonctionnalité a son issue, sa branche et sa demande de fusion, et rien n'a été fusionné sans une CI verte. Mais l'historique le montre bien : plusieurs commits ont la même minute, parce qu'ils ont été validés ensemble à la fin d'une fonctionnalité. C'est le défaut que la correction du jalon 1 m'avait reproché, en moins grave. Avec l'IA, la tentation de tout faire d'un coup ne disparaît pas. Elle revient dès qu'on a peu de temps.
+
+*Mise à jour du 16 décembre au soir : une dernière demande de fusion a suivi ce billet. La [#123](https://github.com/MrCatYes/famille/pull/123) ajoute un bandeau en dégradé coloré en haut de chaque page, comme la carte « Garde aujourd'hui » de l'accueil, et teinte les cartes de la couleur de leur section.*
